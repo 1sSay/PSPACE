@@ -1,0 +1,6 @@
+---
+tags:
+  - "#zerolink"
+links:
+aliases:
+---

@@ -1,0 +1,6 @@
+---
+tags:
+  - "#zerolink"
+  - algorithm
+links:
+---
